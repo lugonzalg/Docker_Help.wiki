@@ -1,10 +1,14 @@
 Docker Cookbook - Page 22
     
     1.12 Running a Docker Container in Detached Mode
-        flag : -d
-
+        
+        flag : -d (Detached)
+        
         simple pull : docker run -d -p 1234:1234 python:2.7 python -m SimpleHTTPServer 1234
-        run : docker_IP.sh to find its IP
+
+        With the below snippet, it pulls/run the container, gets in to interact inside of it, shows it in Firefox and lists the available           
+        docker images.
+
 ```bash
 if [ "$1" = "run" ]
 then
@@ -21,16 +25,18 @@ then
 elif [ "$1" = "status" ]
 then
     docker ps
+elif [ "$1" = "show" ]
+then
+    ifconfig | grep -A1 docker0 | grep inet | /usr/bin/firefox --new-window $(awk '{ print $2 }'):1234
 else
     if [ -z "$1" ]
     then
         echo "Error: No argument"
     else
         echo "Error: Wrong argument $1"
-        echo "Arguments:\n\trun\n\tinteract\n\tlist\n\tstop"
+        echo "Arguments:\n\trun\n\tinteract\n\tlist\n\tshow"
     fi
 fi
-
 ```
 
 ![](https://github.com/lugonzalg/Docker_Help/blob/master/img/Screenshot%20from%202022-05-25%2020-50-28.png)
