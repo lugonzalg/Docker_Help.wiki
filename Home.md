@@ -4,8 +4,6 @@ Docker Cookbook - Page 22
         
         flag : -d (Detached)
         
-        simple pull : docker run -d -p 1234:1234 python:2.7 python -m SimpleHTTPServer 1234
-
         With the below snippet, it pulls/run the container, gets in to interact inside of it, shows it in Firefox and lists the available           
         docker images.
 
