@@ -5,7 +5,7 @@ Docker Cookbook - Page 22
 
         simple pull : docker run -d -p 1234:1234 python:2.7 python -m SimpleHTTPServer 1234
         run : docker_IP.sh to find its IP
-```
+```bash
 if [ "$1" = "run" ]
 then
     docker run -d -p 1234:1234 python:2.7 python -m SimpleHTTPServer 1234
