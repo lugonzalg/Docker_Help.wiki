@@ -4,8 +4,8 @@ Docker Cookbook - Page 22
         
         flag : -d (Detached)
         
-        With the below snippet, it pulls/run the container, gets in to interact inside of it, shows it in Firefox and lists the available           
-        docker images.
+        With the below snippet, it pulls/run the container, gets in to interact inside of it, shows it
+        in Firefox and lists the available docker images.
 
 ```bash
 if [ "$1" = "run" ]
