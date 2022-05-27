@@ -8,7 +8,7 @@ Create a very simple Dockerfile:
 FROM ubuntu:14.04
 
 ENTRYPOINT ["/bin/echo"]
-´´´
+```
 
 ```bash
 if [ "$1" = "build" ]                                                                                                                                                                                              
