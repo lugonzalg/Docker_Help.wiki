@@ -52,7 +52,7 @@ FROM ubuntu:14.04
 CMD ["/bin/echo" , "Hi CMD!"]
 ```
 
-docker build -h
+$ docker build -h
 Usage: docker build [OPTIONS] PATH | URL | -
 Build a new image from the source code at PATH
 --force-rm=false Always remove intermediate containers...
