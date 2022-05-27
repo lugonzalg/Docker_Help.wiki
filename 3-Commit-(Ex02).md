@@ -8,7 +8,7 @@ docker run -t -i ubuntu:14.04 /bin/bash
 
 docker_ID=69079aaaaab1
 
-Run the container create a file inside of it, exit container and commit it.
+Run the container, create a file inside of it, exit and commit it.
 
 docker commit [docker ID] ubuntu:update
 
