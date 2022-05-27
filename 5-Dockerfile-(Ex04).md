@@ -26,13 +26,23 @@ fi
 
 Change ENTRYPOINT for CMD, the argument will change the binary it executes.
 
+```Dockerfile
+FROM ubuntu:14.04
+
+CMD ["/bin/echo" , "Hi CMD!"]
+```
+
 i.e 
 
    CASE 1: docker run [docker_ID] "HeyHo"
 
            > HeyHo
 
-   CASE 2: docker run ... /bin/date
+   CASE 2A: docker run ... /bin/date
+
+           > Hey CDM!
+
+   CASE 2B: docker run ... /bin/date
 
            > Fri May 27 22:24:01 UTC 2022
 
