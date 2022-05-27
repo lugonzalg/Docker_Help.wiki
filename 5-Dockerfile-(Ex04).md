@@ -2,7 +2,7 @@ Page 40
 
 Create your first Dockerfile.
 
-```
+```bash
 if [ "$1" = "build" ]                                                                                                                                                                                              
 then                                                                                                                                                                                                               
     docker build .                                                                                                                                                                                                 
@@ -13,3 +13,5 @@ then
     docker run $docker_id "hey from bash D:"                                                                                                                                                                       
 fi                                                                                                                                                                                                                 
 ```
+
+Create a image through Dockerfile, run it
