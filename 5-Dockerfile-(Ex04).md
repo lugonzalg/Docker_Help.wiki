@@ -1,6 +1,14 @@
 Page 40
 
-Create your first Dockerfile.
+ENTRYPOINT.
+
+Create a very simple Dockerfile:
+
+```Dockerfile
+FROM ubuntu:14.04
+
+ENTRYPOINT ["/bin/echo"]
+´´´
 
 ```bash
 if [ "$1" = "build" ]                                                                                                                                                                                              
