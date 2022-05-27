@@ -1,6 +1,6 @@
 Page 38
 
-# ### ## # Use Docker commit to create new image with persistent changes made on it.
+# Use Docker commit to create new image with persistent changes made on it.
 
 docker run -t -i ubuntu:14.04 /bin/bash
 
