@@ -61,3 +61,8 @@ Build a new image from the source code at PATH
 --rm=true Remove intermediate containers after ...
 -t, --tag="" Repository name (and optionally a tag)...
 ```
+
+optional src: 
+
+[ ] https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+[ ] https://docs.docker.com/engine/reference/builder/
