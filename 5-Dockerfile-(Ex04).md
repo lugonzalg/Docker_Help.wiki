@@ -15,7 +15,7 @@ Run it.
 ```bash
 if [ "$1" = "build" ]                                                                                                                                                                                              
 then                                                                                                                                                                                                               
-    docker build .                                                                                                                                                                                                 
+    docker build -t cookbook:hello .                                                                                                                                                                                                 
 elif [ "$1" = "run" ]                                                                                                                                                                                              
 then                                                                                                                                                                                                               
     docker_id=$(docker images | sed -n '2p' | awk '{ print $3 }')                                                                                                                                                  
