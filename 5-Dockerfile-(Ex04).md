@@ -10,6 +10,8 @@ FROM ubuntu:14.04
 ENTRYPOINT ["/bin/echo"]
 ```
 
+Run it.
+
 ```bash
 if [ "$1" = "build" ]                                                                                                                                                                                              
 then                                                                                                                                                                                                               
@@ -22,4 +24,10 @@ then
 fi                                                                                                                                                                                                                 
 ```
 
-Create a image through Dockerfile, run it
+Change ENTRYPOINT for CMD, no argument needed.
+
+```Dockerfile
+FROM ubuntu:14.04
+
+CMD ["/bin/echo" , "Hi CMD!"]
+```
