@@ -51,8 +51,8 @@ FROM ubuntu:14.04
 
 CMD ["/bin/echo" , "Hi CMD!"]
 ```
-
-$ docker build -h
+```docker
+docker build -h
 Usage: docker build [OPTIONS] PATH | URL | -
 Build a new image from the source code at PATH
 --force-rm=false Always remove intermediate containers...
@@ -60,3 +60,4 @@ Build a new image from the source code at PATH
 -q, --quiet=false Suppress the verbose output generated...
 --rm=true Remove intermediate containers after ...
 -t, --tag="" Repository name (and optionally a tag)...
+```
