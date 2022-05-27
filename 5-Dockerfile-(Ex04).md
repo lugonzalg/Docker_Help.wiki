@@ -38,11 +38,11 @@ i.e
 
            > HeyHo
 
-   CASE 2A: docker run ... /bin/date
+   CASE 2A: docker run [docker_ID] /bin/date
 
            > Hey CDM!
 
-   CASE 2B: docker run ... /bin/date
+   CASE 2B: docker run [docker_ID] /bin/date
 
            > Fri May 27 22:24:01 UTC 2022
 
