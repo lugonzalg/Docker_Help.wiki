@@ -1,3 +1,40 @@
 Page 59
 
-DOCKER_OPTS="--insecure-registry <IP_OF_REGISTRY>:5000"
+```bash
+#src = https://stackoverflow.com/questions/2853803/how-to-echo-shell-commands-as-they-are-executed
+
+set -x
+
+#exe() { echo "\$ $@" ; "$@" ; }
+#exe() { "$@" ; }
+
+if [ "$1" = "create" ]
+then
+    docker pull registry:2
+    docker run -d -p 5000:5000 registry:2
+    curl -i http://localhost:5000/v2/
+elif [ "$1" = "pull" ]
+then
+    docker pull ubuntu:14.04
+elif [ "$1" = "push" ]
+then
+    docker tag ubuntu:14.04 localhost:5000/ubuntu
+    docker push localhost:5000/ubuntu
+elif [ "$1" = "ping" ]
+then
+    curl -i http://localhost:5000/v2/
+elif [ "$1" = "ip" ]
+then
+    ifconfig | grep -A1 docker0 | grep inet | awk '{ print $2 }'
+else
+    if [ -z $1 ]
+    then
+        echo "Error: No parameters"
+    else
+        echo "Error: Wrong parameter"
+        echo "Commands:\n\tcreate\n\t"
+    fi
+fi
+```
+
+DOCKER_OPTS="--insecure-registry 172.17.0.1:5000"
