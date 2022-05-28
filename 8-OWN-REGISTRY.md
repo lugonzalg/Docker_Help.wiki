@@ -34,4 +34,11 @@ else
 fi
 ```
 
-DOCKER_OPTS="--insecure-registry 172.17.0.1:5000"
+enable insecure-registry option.
+
+DOCKER_OPTS="--insecure-registry [docker_IP]:5000"
+
+restart docker
+```bash
+sudo service docker restart
+```
