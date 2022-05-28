@@ -5,9 +5,6 @@ Page 59
 
 set -x
 
-#exe() { echo "\$ $@" ; "$@" ; }
-#exe() { "$@" ; }
-
 if [ "$1" = "create" ]
 then
     docker pull registry:2
