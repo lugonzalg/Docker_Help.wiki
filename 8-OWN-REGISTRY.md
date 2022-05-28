@@ -39,7 +39,7 @@ enable insecure-registry option.
 ```file
 sudo vim /etc/default/docker
 
-DOCKER_OPTS="--insecure-registry [docker_IP]:5000"
+> DOCKER_OPTS="--insecure-registry [docker_IP]:5000"
 ```
 restart docker
 ```bash
