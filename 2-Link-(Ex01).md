@@ -43,12 +43,12 @@ fi
 
 RUN_MYSQL:
 
-    set env for user, pass, database and create a volume for data dump from host.
-    name mysql
+set env for user, pass, database and create a volume for data dump from host.
+name mysql
 
 RUN_WP:
 
-    set env for ... (same).
-    name wordpress
+set env for ... (same).
+name wordpress
 
 After raising both containers, check with 'ls /home/docker/mysql' on the host.
