@@ -17,9 +17,10 @@ then
 elif [ "$1" = "run_mysql" ]
 then
     docker run --name mysqlwp -e MYSQL_ROOT_PASSWORD=wordpressdocker \
-    -e MYSQL_DATABASE=wordpress \
+    -e MYSQL_DATABASE=wordpress \ #create
     -e MYSQL_USER=wordpress \
     -e MYSQL_PASSWORD=wordpresspwd \
+    -v /home/docker/mysql:/var/lib/mysql \
     -d mysql
 elif [ "$1" = "run_wp" ]
 then
