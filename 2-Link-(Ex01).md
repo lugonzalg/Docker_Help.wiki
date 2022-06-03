@@ -2,8 +2,6 @@ Page 28
 
 "Start a MySQL container, give it a name via the --name CLI option, and set the 
 MYSQL_ROOT_PASSWORD via an environment variable:"
-      
-       docker run --name mysqlwp -e MYSQL_ROOT_PASSWORD=wordpressdocker -d mysql
 
 Page 30
 ```bash
