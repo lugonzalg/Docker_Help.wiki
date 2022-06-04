@@ -57,3 +57,5 @@ elif [[ "$1" = "tag-list" ]]; then
 ...
 ```
 [Docker API](https://docs.docker.com/registry/spec/api/)
+
+AUTOMATION THROUGH GIT HOOK
