@@ -63,5 +63,12 @@ AUTOMATION THROUGH GIT HOOK
 Page 66
 
 ```quote
-create a bash script, ./git/hooks/post-commit,
+create a bash script, ./git/hooks/post-commit
+```
+```bash
+#!/bin/bash
+
+tag=`git log -1 HEAD --format="%h"`
+docker build -t foobar:$tag /home/sebgoa/docbook/examples/foobar
+
 ```
