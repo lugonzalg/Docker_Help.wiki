@@ -1,3 +1,5 @@
+Page 71
+
 ```bash
 #!/bin/bash
 
@@ -13,4 +15,4 @@ elif [[ "$1" = "run-host" ]]; then
 fi
 ```
 
-[get ip](http://networkstatic.net/10-examples-of-how-to-get-docker-container-ip-address/)
+[exaples](http://networkstatic.net/10-examples-of-how-to-get-docker-container-ip-address/)
