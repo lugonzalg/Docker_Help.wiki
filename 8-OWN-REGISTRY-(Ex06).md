@@ -69,6 +69,8 @@ create a bash script, ./git/hooks/post-commit
 #!/bin/bash
 
 tag=`git log -1 HEAD --format="%h"`
-docker build -t foobar:$tag /home/sebgoa/docbook/examples/foobar
+docker build -t foobar:$tag $DOCKERFILE_PATH
 
 ```
+
+[webhook](https://docs.docker.com/docker-hub/builds/#webhooks)
