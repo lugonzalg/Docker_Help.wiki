@@ -59,3 +59,9 @@ elif [[ "$1" = "tag-list" ]]; then
 [Docker API](https://docs.docker.com/registry/spec/api/)
 
 AUTOMATION THROUGH GIT HOOK
+
+Page 66
+
+```quote
+create a bash script, ./git/hooks/post-commit,
+```
