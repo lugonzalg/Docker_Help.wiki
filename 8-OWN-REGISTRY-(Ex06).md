@@ -45,7 +45,7 @@ restart docker
 ```bash
 sudo service docker restart
 ```
-
+Page 61
 ```bash
 ...
 elif [[ "$1" = "catalog" ]]; then
