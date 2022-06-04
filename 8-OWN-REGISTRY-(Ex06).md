@@ -72,5 +72,5 @@ tag=`git log -1 HEAD --format="%h"`
 docker build -t foobar:$tag $DOCKERFILE_PATH
 
 ```
-
+Each commit is done, it will build a new image. This way, testing your own programs would be easier.
 [webhook](https://docs.docker.com/docker-hub/builds/#webhooks)
