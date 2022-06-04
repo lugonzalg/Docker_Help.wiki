@@ -45,3 +45,15 @@ restart docker
 ```bash
 sudo service docker restart
 ```
+
+```bash
+...
+elif [[ "$1" = "catalog" ]]; then
+	curl -i "$ip"_catalog
+elif [[ "$1" = "manifest" ]]; then
+	curl -i "$ip"foobar/manifests/latest
+elif [[ "$1" = "tag-list" ]]; then
+	curl -i "$ip"foobar/tags/list
+...
+```
+[Docker API](https://docs.docker.com/registry/spec/api/)
