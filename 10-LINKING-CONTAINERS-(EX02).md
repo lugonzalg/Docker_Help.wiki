@@ -58,3 +58,11 @@ NJS_VERSION=0.7.3
 PKG_RELEASE=1~bullseye
 HOME=/root
 ```
+
+```bash
+docker exec -it web cat /etc/hosts | tail -2
+```
+```terminal
+172.17.0.2	db e1254d1942fd database
+172.17.0.3	6d55ab0ed140
+```
