@@ -12,7 +12,7 @@ fi
 
 The app is linked to the DB. It share's ENV with the DB.
 
-```terminal
+```bash
 docker exec -it web env
 ```
 ```terminal
