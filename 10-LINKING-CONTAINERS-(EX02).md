@@ -75,3 +75,5 @@ docker exec -it lb cat /etc/hosts | tail -2
 172.17.0.3	application 6d55ab0ed140 web
 172.17.0.4	573df4bf537
 ```
+
+[linking containers](https://docs.docker.com/network/links/)
