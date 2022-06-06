@@ -40,6 +40,9 @@ docker exec -it web cat /etc/hosts | tail -2
 172.17.0.2	db e1254d1942fd database
 172.17.0.3	6d55ab0ed140
 ```
+
+The web is linked to the app. It share's ENV with the app.
+
 ```bash
 docker exec -it lb env
 ```
